@@ -1,0 +1,11 @@
+{
+  "name": "terragrunt-ls",
+  "description": "Terragrunt language server (gruntwork-io/terragrunt-ls)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Justos"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/justosbr/claude-code-lsps",
+  "homepage": "https://github.com/gruntwork-io/terragrunt-ls"
+}

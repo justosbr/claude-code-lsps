@@ -1,0 +1,9 @@
+{
+  "terragrunt": {
+    "command": "terragrunt-ls",
+    "args": [],
+    "extensionToLanguage": {
+      ".hcl": "terragrunt"
+    }
+  }
+}
